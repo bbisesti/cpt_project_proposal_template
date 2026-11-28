@@ -154,10 +154,10 @@ Conflict resolution: discuss during meetings and discord chats.
 Workload: split commands evenly, both test and document
 ---
 
-## 12. Documentation & Knowledge Transfer Plan
-Explain how this project will be documented.  Please note that this should include documentation in the UVDesk knowledgebase at the very least.  Programming projects should include readme.md files. 
+## 12. Documentation & Knowledge Transfer Plan 
 
 README with setup and commands, a deployment and maintenance guide, and a UVDESK knowledgebase article so another user/student can run, restart and extend the bot 
+
 ---
 
 ## 13. Faculty/cpt.internal Resources Requested
