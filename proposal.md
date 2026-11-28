@@ -43,17 +43,17 @@ We plan to build a Group Project Manager Discord bot to help a team stay organiz
 ## 5. Technical Stack & Tools
 List the technologies you expect to use.  Please note that this solution MUST live within the cpt.internal network and must be maintainable by future students.
 
-- Operating System (Linux Ubuntu VM on cpt.internal) 
+-Operating System (Linux Ubuntu VM on cpt.internal) 
 
 -Programming Language: python, plus bash scripts 
 
 -Libraries:discord.py 
 
-- Storage: JSON file (stored on the VM) 
+-Storage: JSON file (stored on the VM) 
 
 -Infrastructure: Existing student Ubuntu VM on cpt.internal running the bot 
 
-- Tools: Git/GitHub, Cron
+-Tools: Git/GitHub, Cron
 
 ---
 
