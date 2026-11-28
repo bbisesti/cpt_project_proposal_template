@@ -28,7 +28,6 @@ Jacob: NO ANSWER YET
 ---
 
 ## 3. Problem Statement
-Clearly describe the problem, need, or opportunity this project addresses.
 
 Group projects, especially student projects, often will lose track of who is responsible for what, when meetings are held and who showed up and or contributed. Our bot is aiming to manage this confusion and give structure to the groups in Discord. 
 
@@ -130,8 +129,6 @@ Data: task text and usernames only, no sensitive data
 Logging: Errors logged to a file 
 
 Ethics: Attendance tracking is visible to the team, not hidden
-
-A brief assessment of all of these is required, even if it is "N/A".
 
 ---
 
