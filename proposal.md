@@ -24,7 +24,7 @@ Devin: I'm not set on one career path yet, but I'm interested in software develo
 
 Harry: I am currently not set on a career path yet however I am interested in the field of computers. I am interested in hardware aspect however I would like the experience of the software side.  Similar to my peers/team  this project lets me practice by building something people could potentially be in need of rather than just completing a homework assignment only I will see. I have experience with python shell scripting  SQL and git through classwork and some practice with C++ outside of class 
 
-Jacob: NO ANSWER YET
+Jacob: Pending input
 ---
 
 ## 3. Problem Statement
@@ -63,7 +63,7 @@ Devin: I have basic python/shell knowledge, Git basics and have had exposure thr
 
 Harry:  I have basic python and SQL knowledge, git basics and understandings. Also briefly worked with discord.py library 
 
- Jacob: NO ANSWER YET
+ Jacob: Pending Input
 
  Skills that need to be learned: reading and writing JSON safely in Python. Building a full bot with discord.py beyond the basics. And running a bot as a long-lived service on the VM 
 
