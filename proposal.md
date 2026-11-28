@@ -35,7 +35,6 @@ Group projects, especially student projects, often will lose track of who is res
 ---
 
 ## 4. Proposed Solution Overview
-Provide a high-level description of your proposed solution.
 
 We plan to build a Group Project Manager Discord bot to help a team stay organized right inside Discord. Team members will be able to create tasks with an ID, description, assignee, and due date, view open tasks filtered by person, and mark tasks as complete using their ID. The bot will also include a command to post a meeting minutes template, a help command that lists all available commands, and basic permissions so only team members can add or finish tasks. To keep the project simple, it will not connect to outside tools like Google Calendar, include a separate app or website, or automatically track user data.
 
@@ -79,7 +78,8 @@ MVP With :
 
 -Help command. 
 
- Optional Stretch Goals: reminders, attendance log, weekly summary, priorities. 
+-Optional Stretch Goals: reminders, attendance log, weekly summary, priorities. 
+
 
 ---
 
@@ -124,18 +124,18 @@ Separate coursework and other responsibilities are another time constraint; We a
 
 - Authorization: only team members can delete or edit tasks 
 
-Data: task text and usernames only, no sensitive data 
+- Data: task text and usernames only, no sensitive data 
 
-Logging: Errors logged to a file 
+- Logging: Errors logged to a file 
 
-Ethics: Attendance tracking is visible to the team, not hidden
+- Ethics: Attendance tracking is visible to the team, not hidden
 
 ---
 
 ## 11. Team Structure (If Applicable)
 Roles:  
 
- Project Lead and primary contact: Devin 
+Project Lead and primary contact: Devin 
 
 Task Commands: Devin 
 
